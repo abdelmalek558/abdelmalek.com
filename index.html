@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trading Basics</title>
+  <style>
+
+/* =========================
+   1) QUICK THEME SETTINGS
+   Change these colors first.
+   ========================= */
+:root{
+  --main:#705ee8;
+  --soft:#27243b;
+  --ink:#fcb51d;
+  --muted:#646078;
+  --line:#8c8c8f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--soft);font-family:Inter,Arial,sans-serif}
+.page{width:min(1000px,90%);margin:auto}
+
+/* =========================
+   2) NAVBAR
+   Add or remove simple <li> items in the HTML.
+   ========================= */
+nav{display:flex;justify-content:space-between;align-items:center;gap:28px;padding:24px 0}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:800;font-size:20px;text-decoration:none;white-space:nowrap}
+.brand-mark{display:grid;place-items:center;width:38px;height:38px;border:2px solid var(--ink);border-radius:12px;background:white;color:var(--main);box-shadow:4px 4px 0 var(--main)}
+.nav-links{display:flex;align-items:center;gap:24px;margin:0;padding:0;list-style:none}
+.nav-links a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:700}
+.nav-links a:hover{color:var(--main)}
+
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:45px 0 70px}
+.tag{color:var(--main);font-weight:800;letter-spacing:2px;font-size:12px}
+h1{margin:12px 0;font-size:clamp(48px,8vw,82px);line-height:.95;letter-spacing:-3px}
+.intro{color:var(--muted);font-size:18px;line-height:1.7}
+.cta{display:inline-flex;align-items:center;gap:9px;border:0;border-radius:99px;padding:14px 22px;color:white;background:var(--main);font-weight:800;text-decoration:none;cursor:pointer}
+.button-icon{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.photo{width:100%;height:500px;object-fit:cover;border:3px solid var(--ink);border-radius:28px;background:white;box-shadow:10px 10px 0 var(--main)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:60px}
+.card{padding:22px;background:white;border:2px solid var(--ink);border-radius:18px}
+.icon-box{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--soft);color:var(--main);border:1px solid var(--line)}
+.icon{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h2{margin:14px 0 8px;font-size:18px}
+.card p{margin:0;color:var(--muted);line-height:1.6}
+footer{padding:22px 0 35px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+
+@media(max-width:700px){
+  nav{align-items:flex-start;flex-direction:column;gap:18px}
+  .nav-links{width:100%;gap:16px;overflow-x:auto;padding-bottom:4px}
+  .nav-links li{flex:0 0 auto}
+  .hero{grid-template-columns:1fr;padding-top:28px}
+  .photo{height:380px}
+  .cards{grid-template-columns:1fr}
+  h1{letter-spacing:-2px}
+}
+
+  </style>
+
+
+</head>
+<body>
+  <div class="page" id="home">
+    <nav aria-label="Main navigation">
+      <a class="logo" href="#home">
+        <span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="m7 15 4-4 3 3 5-7"/><path d="M16 7h3v3"/></svg></span>
+        boomerang2.0ultra
+      </a>
+
+      <!-- NAVBAR: duplicate, rename or delete any <li> below -->
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#facts">Lessons</a></li>
+      </ul>
+    </nav>
+
+    <main class="hero" id="about">
+      <section>
+        <div class="tag">LEARN · PRACTICE · REVIEW</div>
+        <h1>Trading,<br>made simple.</h1>
+        <p class="intro">Trading is the act of buying and selling assets. Good traders study price movement, plan their risk and keep learning from every decision.</p>
+        <a class="cta" href="#facts">Explore basics <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M7 14l5 5 5-5"/></svg></a>
+      </section>
+
+      <!-- IMAGE: replace only the src link below -->
+      <img class="photo" src="https://www.google.com/search?sca_esv=f0070ca33e40f0b6&udm=2&fbs=ABfTbFUDadgeu2mn4mYJ8iEZ1GUDDuwRa4um-2LNhBFWIpqZcx03T_c-sxlWNSQGlFlWDknwWQhu248SP6Defsqge3KAAIlGtex4bApITV-76CXoUHbSWI6zvtcJdAPb0u1dR79ovSVdwtNE5iUmPEC9kkRX-9kMfj9YZegyXnq2Pcl9DVLtG79IdMthHqAbwHJTGBWaVaBHdVX6hXJu0CKKrAxZycluhg&q=images+graphique+trading&sa=X&ved=2ahUKEwjSlID324SWAxU-TP4FHW6NFacQtKgLegQIFRAB&biw=1366&bih=641&dpr=1#ip=1&sv=CAMSURoyKhBlLTZYRV8xU0oxQWRfMERNMg42WEVfMVNKMUFkXzBETToORHRKZE1nVDZrRV9HVk0gBCoXCgFzEhBlLTZYRV8xU0oxQWRfMERNGAEwARgHILyWwKwDSggQARgBIAEoAQ">
+    </main>
+
+    <!-- CARDS: duplicate, edit or delete any <article class="card"> -->
+    <section class="cards" id="facts">
+    <article class="card">
+      <div class="icon-box"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10h4v10M10 20V4h4v16M16 20v-7h4v7"/><path d="M3 20h18"/></svg></div>
+      <h2>Read the chart</h2>
+      <p>Price charts show how an asset moved over time.</p>
+    </article>
+    <article class="card">
+      <div class="icon-box"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v6c0 5-3.4 8-8 9-4.6-1-8-4-8-9V6l8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></div>
+      <h2>Manage risk</h2>
+      <p>Decide what you can afford to lose before entering.</p>
+    </article>
+    <article class="card">
+      <div class="icon-box"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h12a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2V3Z"/><path d="M8 3v18M11 8h5M11 12h5M11 16h3"/></svg></div>
+      <h2>Keep a journal</h2>
+      <p>Record decisions and review what worked or failed.</p>
+    </article>
+    </section>
+
+    <footer>Educational example only · Not financial advice · Photo via Unsplash</footer>
+  </div>
+</body>
+</html>
